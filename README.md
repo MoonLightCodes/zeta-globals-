@@ -1,5 +1,7 @@
 # Zeta Segment — Diamond Elite Rewards Email Template
 
+#Live Link https://moonlightcodes.github.io/zeta-globals-/
+
 ## 📋 Overview
 
 A responsive HTML email template designed for Zeta Segment's Diamond Elite rewards program. This email celebrates customer achievements and showcases premium benefits in an elegant, mobile-friendly layout.
