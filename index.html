@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/webp;base64,UklGRtQGAABXRUJQVlA4IMgGAADwNACdASqkAfcAPp1OpE2lpCOiIVS4ULATiWdu4XYBGj+Pz3nDWz+773PWvmQ8vc8jxTP1Z67/mA6MnlgdaR6Mfmqf9b2gv25sTeu8+O/J/mLM/tAv8b3yy4QgbI1Vit9P1IhHmYvZBPMzF7IJ5mYvZBPMzF7IJ5mYvZBPMzF7IJ5mYvZBPMzF7IJ5mYvZBPMzF7IJ5mYvZBPMzF7IJ5mYvZBPMzF7IJ5mYvZBPMuUBlDrY9MR01HfxTOqgkz+/3n/mVCCnYDz27oQhklMDHQZpRkFzwVA0dwO7bffXq9K5YXlXPuBkZf1acvw1sgKYxnCdWxNDFDWGU31SSTFRJk8a0zR+4RgHsCbkg9Ii8Jye1NYM0oyFQBF8dD9zNrTYcqRBa6HKO2BzS7795CjQ7u53Ik2bIevYE3ay0F6HGWUoa2t/CEXcLpne/BB54Xqjl1N5sxw9qawZpRuMYmYg2MFhLQnCuprBmlGQXPJREE8zMXsgnmZi9kE8zMXsgnmZi9kE8zMXsgnmZi9kE8zMXsgnmZi9kE8zMXsgnmZi9kE8zMXsgnmZi9kE8zMXsgnl8AA/v+7EAAAAAAAAql8KBU6YGecLD0/fHXnZ4E50u5L7/rY6ak7d47kn1TG6s5jNR5hhXaWDGBZuwJZKaCvt4a+Vvp+u8FVndmi485Ld7O0tdED8Dx1Z6fC9ilzrUNjYqJnKabe24B7B70L/qqU9zyw0wH//gGpRBUb6w3KSXkCYiJbLMPHMCBDew/8K8akvj2khcLJMiAJ57857z6Jp0xwGLZQyHlc1V18oX596ripKwDfkqcGJ31HXcIni5jcU4BWVqwCYbo5XJtHBP1btblgretUgVZ3PW6An+x/uC3qoDAjun1NuB1rKKQHp0hsxc+YE+yYlHlruBKPam6j8uJ2iZX1ULB6bxpPOCPC4+Ja6GCBCrqwH6tqt4kFSifaHg8+2BteFDeQylJnWPtTHYOXQSKEm9Ih6UxJP5yUqg5ATvVYNOJlHuZsqZED8wd/SRmTQ5YmxEpMbfqxgbzhao2LBe6PH0CxrUKhfa3BClAhAjSBumZ1xg3p/jfgh+IUwEhGbf2XFxTHs0UH8Jbf46uEmL7Rlw2uIKseaO1s+EyP7YqEDqC5HQ5uaHwzTwkpdzkh61uGJ640P/9EbyYEVAqlnYFuuBhQP2Ohuu0ZKU5DV/+crxxUhSvNr/AgAW7a5m5EjTvid888gDtVkqxE4URuMw/H/EorRNUew3bdufZBC/1RpY75yRqjeKlcHb7yGcum8JEgzCDniyh+iYpdGU/fc5pikyHlZ1q9HhEUUlfYeFVP9pTrKqmCoq9Q6VuHbp5Ml8XLokikfO+/SR35+nY+jUPnzvVie1gQKetK6FMmErumqriPXdetJS7T1qaj9uN7xvDNHw7sQkzBM9gNK8feFA7qSQnrMO3q144jreR1jhc3CUJcn8C1FdwN/WsuLvPtE/jcY2E6+6HOPEMyr1RJnBrs1Uzz0Ww0N3dt9HO+ElnbQaI/fAPaTf4nXsItw3cRagymazwh7dlyDLe/7XAi23yyPkt4EvjvfwKk1UK5HJmsDXKnldODpz+JSbm6DsK5su9IaaxSCHWHr9/IDxEWR31+YYw+BYGs489eZozba2a4B0rBfD9YdxCnm8JXwqeO4aI5mmJ7abMCR2NemD0oQtEjMg+MLUV6ZMY2LPlPFoedwW9sGVti6VtYKd6f1bycEEQEzVqXjE81u4BtnQ9dlSdWk7ct4a5e5caOX2GQFCOGmsBTTcnzhgA2r1uLAqUaRFQsl+8xW4K5Qtu1ZKFCzYai3p2FrXvm0yw44PYhw6eR68kkBNYTIBYZY2USXuPTF7qu6RCmi2H2xjfmpuw6wKBJBAQOu8+/jSR8D3Eh4pwdn7Lx+//gWMO1IyB9BEJZMIh9JN/6BfRpRH8Vf6fhjEN78Lya95YSTZ2eYmXpzP69tldhn9o+wowRzDoIO0ccol3nxNiKtrw938NmdwzbAEHabGfNQYgOmHRfft/ns2GKzb3m4mgoBBKdVNFEY0lbKVAxXIIFwQu5SFmZ3cJXvRHwNotDSePZsjnwiLFKr1xOJgUVF8r4OAKTMk8VTQuKsnkrFh4qgGTDh9LB/fMZD/tnnn6eet2vnEBXP92Webh12TlB3QpwhQIH15JKKfRRG1HaKzVBRKW2hFW9Wp6ddVXXt0T//Hk0KOjCbgmssRD+HBjpo5xIMQc2fojAAzat0fgIfVolflAvhEqxAZgDfEq0lF772+E7u4/vcRFmPzCND5Y64IXfJwTKCoSmoAAAAAAAAAAAAA=="
+    />
+    <title>Zeta Segment — Webpage with Burger Menu</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+    "
+  >
+    <!-- ✅ PRE-HEADER -->
+    <div
+      style="
+        background-color: #f4f4f4;
+        text-align: center;
+        padding: 8px 10px;
+        font-size: 13px;
+        color: #555;
+      "
+    >
+      Experience your rewards journey with Zeta Segment – Diamond Elite Level
+      Achieved!
+    </div>
+
+    <!-- ✅ NAV BAR -->
+    <nav
+      id="navbar"
+      style="
+        background: linear-gradient(90deg, #111, #333);
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 5%;
+        flex-wrap: wrap;
+        position: relative;
+      "
+    >
+      <!-- Logo -->
+      <div
+        style="display: flex; align-items: center; gap: 10px; cursor: pointer"
+      >
+        <img
+          src="https://cdn.braze.eu/image_uploads/files/68dd5706184fc300636dbc04/original.png?1759336198"
+          alt="Logo"
+          style="width: 80px; height: auto; border-radius: 5px"
+        />
+        <span style="font-weight: bold; font-size: 18px; letter-spacing: 0.5px"
+          >Zeta Segment</span
+        >
+      </div>
+
+      <!-- Burger icon -->
+      <div
+        id="burger"
+        onclick="toggleMenu()"
+        style="
+          display: none;
+          flex-direction: column;
+          justify-content: center;
+          cursor: pointer;
+          gap: 4px;
+          padding: 8px;
+        "
+      >
+        <div style="width: 25px; height: 3px; background: white"></div>
+        <div style="width: 25px; height: 3px; background: white"></div>
+        <div style="width: 25px; height: 3px; background: white"></div>
+      </div>
+
+      <!-- Nav Links -->
+      <div
+        id="nav-links"
+        style="display: flex; gap: 20px; font-size: 14px; flex-wrap: wrap"
+      >
+        <a href="#" style="color: white; text-decoration: none">Home</a>
+        <a href="#" style="color: white; text-decoration: none">Offers</a>
+        <a href="#" style="color: white; text-decoration: none">Rewards</a>
+        <a href="#" style="color: white; text-decoration: none">Contact</a>
+      </div>
+    </nav>
+
+    <!-- ✅ HERO SECTION -->
+    <section
+      style="text-align: center; padding: 40px 15px; background-color: #e9ecef"
+    >
+      <h1 style="font-size: 28px; font-weight: 700; margin-bottom: 10px">
+        You've Made It, <span style="color: #ec008c">Diamond Elite!</span>
+      </h1>
+      <p style="font-size: 15px; color: #555">Kimpton Fitzroy Hotel – London</p>
+      <img
+        src="https://cdn.braze.eu/image_uploads/files/68dd5705184fc300636dbc02/original.png?1759336197"
+        alt="Hotel"
+        style="
+          width: 100%;
+          max-width: 600px;
+          border-radius: 6px;
+          display: block;
+          margin: 20px auto;
+        "
+      />
+    </section>
+
+    <!-- ✅ BODY SECTION -->
+    <section style="padding: 40px 15px; text-align: center">
+      <h2 style="font-size: 22px; font-weight: 700; text-transform: uppercase">
+        Say Hello to Diamond Status
+      </h2>
+      <p
+        style="
+          font-size: 16px;
+          max-width: 600px;
+          margin: 10px auto;
+          line-height: 1.6;
+        "
+      >
+        Enjoy milestone rewards, exclusive perks, and dedicated support that
+        take your travel to the next level.
+      </p>
+
+      <div
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 20px;
+          margin-top: 30px;
+        "
+      >
+        <div
+          style="
+            width: 260px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #ffffff;
+          "
+        >
+          <img
+            src="https://cdn.braze.eu/image_uploads/files/68dd5707184fc300636dbc05/original.png?1759336198"
+            alt="Bonus Points"
+            style="width: 100%; max-width: 180px; display: block; margin: auto"
+          />
+          <p style="font-size: 14px; line-height: 1.5; margin-top: 10px">
+            Earn 100% more bonus points every time you stay.
+          </p>
+        </div>
+        <div
+          style="
+            width: 260px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #ffffff;
+          "
+        >
+          <img
+            src="https://cdn.braze.eu/image_uploads/files/68dd5707184fc300636dbc06/original.png?1759336199"
+            alt="Free Breakfast"
+            style="width: 100%; max-width: 180px; display: block; margin: auto"
+          />
+          <p style="font-size: 14px; line-height: 1.5; margin-top: 10px">
+            Free Breakfast Welcome Amenity Choice.
+          </p>
+        </div>
+        <div
+          style="
+            width: 260px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #ffffff;
+          "
+        >
+          <img
+            src="https://cdn.braze.eu/image_uploads/files/68dd5708184fc300636dbc07/original.png?1759336199"
+            alt="Support"
+            style="width: 100%; max-width: 180px; display: block; margin: auto"
+          />
+          <p style="font-size: 14px; line-height: 1.5; margin-top: 10px">
+            24/7 Dedicated Diamond Support.
+          </p>
+        </div>
+      </div>
+
+      <a
+        href="#"
+        style="
+          display: inline-block;
+          margin-top: 40px;
+          background-color: #e7532b;
+          color: white;
+          text-decoration: none;
+          font-weight: 600;
+          font-size: 16px;
+          padding: 12px 30px;
+          border-radius: 5px;
+        "
+        >See All Benefits</a
+      >
+    </section>
+
+    <!-- ✅ REWARDS SECTION -->
+    <section
+      style="background-color: #f7f7f7; padding: 50px 15px; text-align: center"
+    >
+      <h2 style="font-size: 22px; font-weight: 700">
+        Select Your Milestone Rewards
+      </h2>
+      <p
+        style="
+          font-size: 15px;
+          max-width: 600px;
+          margin: 10px auto 30px;
+          color: #333;
+        "
+      >
+        Cheers to 70 nights! Choose two rewards that fit your lifestyle – from
+        bonus points to dining and suite upgrades.
+      </p>
+
+      <div
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 20px;
+        "
+      >
+        <div
+          style="
+            width: 220px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: white;
+          "
+        >
+          <img
+            src="https://cdn.braze.eu/image_uploads/files/68dd8b6df32776006383e78b/original.png?1759349613"
+            alt="Bonus Points"
+            style="width: 60px"
+          />
+          <p style="font-size: 14px; margin-top: 10px">
+            Get 10,000 Bonus Points instantly.
+          </p>
+        </div>
+        <div
+          style="
+            width: 220px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: white;
+          "
+        >
+          <img
+            src="https://cdn.braze.eu/image_uploads/files/68dd8b6df32776006383e78c/original.png?1759349613"
+            alt="Dine"
+            style="width: 60px"
+          />
+          <p style="font-size: 14px; margin-top: 10px">
+            Dine on us with five $20 Food & Beverage Rewards.
+          </p>
+        </div>
+        <div
+          style="
+            width: 220px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: white;
+          "
+        >
+          <img
+            src="https://cdn.braze.eu/image_uploads/files/68dd8b6ef32776006383e78d/original.png?1759349614"
+            alt="Relax"
+            style="width: 60px"
+          />
+          <p style="font-size: 14px; margin-top: 10px">
+            Relax with two Confirmable Suite Upgrades.
+          </p>
+        </div>
+        <div
+          style="
+            width: 220px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: white;
+          "
+        >
+          <img
+            src="https://cdn.braze.eu/image_uploads/files/68dd8b6ef32776006383e78e/original.png?1759349614"
+            alt="Lounge"
+            style="width: 60px"
+          />
+          <p style="font-size: 14px; margin-top: 10px">
+            Annual Lounge Membership for your ultimate getaway.
+          </p>
+        </div>
+      </div>
+
+      <a
+        href="#"
+        style="
+          display: inline-block;
+          margin-top: 40px;
+          background-color: #e7532b;
+          color: white;
+          text-decoration: none;
+          font-weight: 600;
+          font-size: 16px;
+          padding: 12px 30px;
+          border-radius: 5px;
+        "
+        >Choose Your Rewards</a
+      >
+    </section>
+
+    <!-- ✅ SOCIAL MEDIA -->
+    <section
+      style="
+        text-align: center;
+        padding: 30px 0;
+        background-color: #222;
+        color: white;
+      "
+    >
+      <p style="font-size: 14px; margin-bottom: 15px">Follow us for updates</p>
+      <div style="display: flex; justify-content: center; gap: 20px">
+        <a href="#" style="display: inline-block"
+          ><img
+            src="https://cdn.braze.eu/image_uploads/files/68dd8b6cf32776006383e78a/original.png?1759349612"
+            alt="Facebook"
+            style="width: 28px"
+        /></a>
+        <a href="#" style="display: inline-block"
+          ><img
+            src="https://cdn.braze.eu/appboy/communication/assets/image_assets/images/68dd8bce9d14af00638ef5ae/original.png?1759349710"
+            alt="Twitter"
+            style="width: 28px"
+        /></a>
+        <a href="#" style="display: inline-block"
+          ><img
+            src="https://cdn.braze.eu/image_uploads/files/68dd8b6ff32776006383e790/original.png?1759349615"
+            alt="Instagram"
+            style="width: 28px"
+        /></a>
+      </div>
+    </section>
+
+    <!-- ✅ FOOTER -->
+    <footer
+      style="
+        background-color: #111;
+        color: #ccc;
+        text-align: center;
+        padding: 30px 10px;
+        font-size: 13px;
+      "
+    >
+      <p style="margin-bottom: 10px">
+        &copy; 2025 Zeta Segment. All Rights Reserved.
+      </p>
+      <p style="margin-bottom: 10px">
+        <a href="#" style="color: #ec008c; text-decoration: none"
+          >Terms & Conditions</a
+        >
+        |
+        <a href="#" style="color: #ec008c; text-decoration: none"
+          >Privacy Policy</a
+        >
+      </p>
+      <p style="font-size: 12px; color: #777">
+        If you no longer wish to receive updates,
+        <a href="#" style="color: #ec008c; text-decoration: underline"
+          >unsubscribe</a
+        >.
+      </p>
+    </footer>
+
+    <!-- ✅ INLINE SCRIPT FOR BURGER MENU -->
+    <script>
+      function toggleMenu() {
+        const navLinks = document.getElementById("nav-links");
+        if (navLinks.style.display === "flex") {
+          navLinks.style.display = "none";
+        } else {
+          navLinks.style.display = "flex";
+          navLinks.style.flexDirection = "column";
+          navLinks.style.width = "100%";
+          navLinks.style.background = "linear-gradient(90deg,#111,#333)";
+          navLinks.style.textAlign = "center";
+          navLinks.style.padding = "15px 0";
+        }
+      }
+
+      // Responsive adjustment
+      function checkWidth() {
+        const burger = document.getElementById("burger");
+        const navLinks = document.getElementById("nav-links");
+        if (window.innerWidth <= 768) {
+          burger.style.display = "flex";
+          navLinks.style.display = "none";
+        } else {
+          burger.style.display = "none";
+          navLinks.style.display = "flex";
+          navLinks.style.flexDirection = "row";
+          navLinks.style.width = "auto";
+          navLinks.style.padding = "0";
+        }
+      }
+
+      window.addEventListener("resize", checkWidth);
+      window.addEventListener("load", checkWidth);
+    </script>
+  </body>
+</html>
